@@ -1,0 +1,12 @@
+.list-item-container {
+  margin-right: 15px;
+  margin-top: 15px;
+}
+.image {
+  width: 250px;
+  height: 200px;
+}
+.description {
+  color: #000000;
+  font-family: 'Roboto';
+}
